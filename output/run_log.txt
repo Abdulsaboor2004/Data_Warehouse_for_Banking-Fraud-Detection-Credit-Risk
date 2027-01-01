@@ -1,0 +1,285 @@
+PASS: source counts, SQLite integrity, foreign keys, SCD2 intervals, profit and fraud reconciliation.
+PASS: source counts, SQLite integrity, foreign keys, SCD2 intervals, profit and fraud reconciliation.
+
+SUMMARY
+[
+  {
+    "customers": 100,
+    "transactions": 937,
+    "frauds": 4,
+    "payments": 254,
+    "late_payments": 27,
+    "loans": 128,
+    "defaults": 19,
+    "risk_versions": 163,
+    "branch_months": 667,
+    "branches": 116,
+    "sample_profit_cu": 436960.77
+  }
+]
+
+FRAUD_BY_CATEGORY
+[
+  {
+    "category": "Utilities",
+    "transactions": 65,
+    "frauds": 2,
+    "fraud_pct": 3.08
+  },
+  {
+    "category": "Fund Transfer",
+    "transactions": 76,
+    "frauds": 2,
+    "fraud_pct": 2.63
+  },
+  {
+    "category": "Travel",
+    "transactions": 68,
+    "frauds": 0,
+    "fraud_pct": 0.0
+  },
+  {
+    "category": "Shopping",
+    "transactions": 60,
+    "frauds": 0,
+    "fraud_pct": 0.0
+  },
+  {
+    "category": "Salary Credit",
+    "transactions": 59,
+    "frauds": 0,
+    "fraud_pct": 0.0
+  },
+  {
+    "category": "Rent",
+    "transactions": 62,
+    "frauds": 0,
+    "fraud_pct": 0.0
+  },
+  {
+    "category": "Insurance",
+    "transactions": 64,
+    "frauds": 0,
+    "fraud_pct": 0.0
+  },
+  {
+    "category": "Healthcare",
+    "transactions": 75,
+    "frauds": 0,
+    "fraud_pct": 0.0
+  },
+  {
+    "category": "Groceries",
+    "transactions": 69,
+    "frauds": 0,
+    "fraud_pct": 0.0
+  },
+  {
+    "category": "Fuel",
+    "transactions": 80,
+    "frauds": 0,
+    "fraud_pct": 0.0
+  }
+]
+
+DEFAULT_BY_BRANCH
+[
+  {
+    "branch_name": "Lucknow Branch 3",
+    "loans": 5,
+    "defaults": 3,
+    "default_pct": 60.0
+  },
+  {
+    "branch_name": "Bengaluru Branch 9",
+    "loans": 3,
+    "defaults": 0,
+    "default_pct": 0.0
+  },
+  {
+    "branch_name": "Chennai Branch 3",
+    "loans": 3,
+    "defaults": 0,
+    "default_pct": 0.0
+  },
+  {
+    "branch_name": "Delhi Branch 5",
+    "loans": 3,
+    "defaults": 0,
+    "default_pct": 0.0
+  },
+  {
+    "branch_name": "Hyderabad Branch 8",
+    "loans": 3,
+    "defaults": 0,
+    "default_pct": 0.0
+  },
+  {
+    "branch_name": "Kochi Branch 2",
+    "loans": 3,
+    "defaults": 0,
+    "default_pct": 0.0
+  },
+  {
+    "branch_name": "Kochi Branch 3",
+    "loans": 3,
+    "defaults": 0,
+    "default_pct": 0.0
+  },
+  {
+    "branch_name": "Kolkata Branch 4",
+    "loans": 3,
+    "defaults": 0,
+    "default_pct": 0.0
+  },
+  {
+    "branch_name": "Mumbai Branch 2",
+    "loans": 3,
+    "defaults": 0,
+    "default_pct": 0.0
+  },
+  {
+    "branch_name": "Pune Branch 7",
+    "loans": 3,
+    "defaults": 1,
+    "default_pct": 33.33
+  }
+]
+
+PROFIT_BY_BRANCH
+[
+  {
+    "branch_name": "Lucknow Branch 3",
+    "revenue_cu": 30672.79,
+    "expense_cu": 456.5,
+    "profit_cu": 30216.29
+  },
+  {
+    "branch_name": "Delhi Branch 5",
+    "revenue_cu": 18266.44,
+    "expense_cu": 592.5,
+    "profit_cu": 17673.94
+  },
+  {
+    "branch_name": "Delhi Branch 9",
+    "revenue_cu": 16180.06,
+    "expense_cu": 491.0,
+    "profit_cu": 15689.06
+  },
+  {
+    "branch_name": "Kolkata Branch 2",
+    "revenue_cu": 15432.56,
+    "expense_cu": 244.5,
+    "profit_cu": 15188.06
+  },
+  {
+    "branch_name": "Kochi Branch 4",
+    "revenue_cu": 14413.56,
+    "expense_cu": 814.0,
+    "profit_cu": 13599.56
+  },
+  {
+    "branch_name": "Chennai Branch 1",
+    "revenue_cu": 14193.46,
+    "expense_cu": 615.0,
+    "profit_cu": 13578.46
+  },
+  {
+    "branch_name": "Kochi Branch 3",
+    "revenue_cu": 13521.62,
+    "expense_cu": 747.0,
+    "profit_cu": 12774.62
+  },
+  {
+    "branch_name": "Pune Branch 9",
+    "revenue_cu": 12462.75,
+    "expense_cu": 115.0,
+    "profit_cu": 12347.75
+  },
+  {
+    "branch_name": "Chennai Branch 3",
+    "revenue_cu": 12213.08,
+    "expense_cu": 435.5,
+    "profit_cu": 11777.58
+  },
+  {
+    "branch_name": "Nagpur Branch 6",
+    "revenue_cu": 12316.73,
+    "expense_cu": 579.0,
+    "profit_cu": 11737.73
+  }
+]
+
+MONTHLY
+[
+  {
+    "year": 2025,
+    "month": 1,
+    "transactions": 79,
+    "frauds": 0,
+    "volume_cu": 159562.78
+  },
+  {
+    "year": 2025,
+    "month": 2,
+    "transactions": 73,
+    "frauds": 2,
+    "volume_cu": 174209.27
+  },
+  {
+    "year": 2025,
+    "month": 3,
+    "transactions": 74,
+    "frauds": 1,
+    "volume_cu": 102187.95
+  },
+  {
+    "year": 2025,
+    "month": 4,
+    "transactions": 76,
+    "frauds": 0,
+    "volume_cu": 147121.48
+  },
+  {
+    "year": 2025,
+    "month": 5,
+    "transactions": 81,
+    "frauds": 0,
+    "volume_cu": 135438.02
+  },
+  {
+    "year": 2025,
+    "month": 6,
+    "transactions": 68,
+    "frauds": 0,
+    "volume_cu": 147126.8
+  },
+  {
+    "year": 2025,
+    "month": 7,
+    "transactions": 91,
+    "frauds": 0,
+    "volume_cu": 165726.62
+  },
+  {
+    "year": 2025,
+    "month": 8,
+    "transactions": 79,
+    "frauds": 0,
+    "volume_cu": 154787.34
+  },
+  {
+    "year": 2025,
+    "month": 9,
+    "transactions": 73,
+    "frauds": 0,
+    "volume_cu": 151326.27
+  },
+  {
+    "year": 2025,
+    "month": 10,
+    "transactions": 75,
+    "frauds": 0,
+    "volume_cu": 136916.35
+  }
+]

@@ -1,0 +1,9 @@
+test_complete_warehouse (__main__.Tests.test_complete_warehouse) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.096s
+
+OK
+PASS: source counts, SQLite integrity, foreign keys, SCD2 intervals, profit and fraud reconciliation.
+PASS: source counts, SQLite integrity, foreign keys, SCD2 intervals, profit and fraud reconciliation.
+PASS: source counts, SQLite integrity, foreign keys, SCD2 intervals, profit and fraud reconciliation.

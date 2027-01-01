@@ -1,0 +1,2 @@
+customers,transactions,frauds,payments,late_payments,loans,defaults,risk_versions,branch_months,branches,sample_profit_cu
+100,937,4,254,27,128,19,163,667,116,436960.77

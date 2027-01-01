@@ -1,0 +1,15 @@
+category,transactions,frauds,fraud_pct
+Utilities,65,2,3.08
+Fund Transfer,76,2,2.63
+Travel,68,0,0.0
+Shopping,60,0,0.0
+Salary Credit,59,0,0.0
+Rent,62,0,0.0
+Insurance,64,0,0.0
+Healthcare,75,0,0.0
+Groceries,69,0,0.0
+Fuel,80,0,0.0
+Entertainment,65,0,0.0
+Education,64,0,0.0
+Dining,59,0,0.0
+ATM Withdrawal,71,0,0.0

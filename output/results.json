@@ -1,0 +1,1403 @@
+{
+  "summary": {
+    "customers": 100,
+    "transactions": 937,
+    "frauds": 4,
+    "payments": 254,
+    "late_payments": 27,
+    "loans": 128,
+    "defaults": 19,
+    "risk_versions": 163,
+    "branch_months": 667,
+    "branches": 116,
+    "sample_profit_cu": 436960.77
+  },
+  "fraud_by_category": [
+    {
+      "category": "Utilities",
+      "transactions": 65,
+      "frauds": 2,
+      "fraud_pct": 3.08
+    },
+    {
+      "category": "Fund Transfer",
+      "transactions": 76,
+      "frauds": 2,
+      "fraud_pct": 2.63
+    },
+    {
+      "category": "Travel",
+      "transactions": 68,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "Shopping",
+      "transactions": 60,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "Salary Credit",
+      "transactions": 59,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "Rent",
+      "transactions": 62,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "Insurance",
+      "transactions": 64,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "Healthcare",
+      "transactions": 75,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "Groceries",
+      "transactions": 69,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "Fuel",
+      "transactions": 80,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "Entertainment",
+      "transactions": 65,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "Education",
+      "transactions": 64,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "Dining",
+      "transactions": 59,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    },
+    {
+      "category": "ATM Withdrawal",
+      "transactions": 71,
+      "frauds": 0,
+      "fraud_pct": 0.0
+    }
+  ],
+  "default_by_branch": [
+    {
+      "branch_name": "Lucknow Branch 3",
+      "loans": 5,
+      "defaults": 3,
+      "default_pct": 60.0
+    },
+    {
+      "branch_name": "Bengaluru Branch 9",
+      "loans": 3,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Chennai Branch 3",
+      "loans": 3,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Delhi Branch 5",
+      "loans": 3,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Hyderabad Branch 8",
+      "loans": 3,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kochi Branch 2",
+      "loans": 3,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kochi Branch 3",
+      "loans": 3,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kolkata Branch 4",
+      "loans": 3,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Mumbai Branch 2",
+      "loans": 3,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Pune Branch 7",
+      "loans": 3,
+      "defaults": 1,
+      "default_pct": 33.33
+    },
+    {
+      "branch_name": "Bhopal Branch 4",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Bhopal Branch 5",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Chandigarh Branch 2",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Chandigarh Branch 4",
+      "loans": 2,
+      "defaults": 1,
+      "default_pct": 50.0
+    },
+    {
+      "branch_name": "Chennai Branch 1",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Chennai Branch 8",
+      "loans": 2,
+      "defaults": 1,
+      "default_pct": 50.0
+    },
+    {
+      "branch_name": "Delhi Branch 1",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Delhi Branch 9",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Hyderabad Branch 4",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Jaipur Branch 3",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kochi Branch 1",
+      "loans": 2,
+      "defaults": 1,
+      "default_pct": 50.0
+    },
+    {
+      "branch_name": "Kochi Branch 4",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kolkata Branch 2",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kolkata Branch 2",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kolkata Branch 6",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Lucknow Branch 4",
+      "loans": 2,
+      "defaults": 1,
+      "default_pct": 50.0
+    },
+    {
+      "branch_name": "Nagpur Branch 4",
+      "loans": 2,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Pune Branch 1",
+      "loans": 2,
+      "defaults": 1,
+      "default_pct": 50.0
+    },
+    {
+      "branch_name": "Ahmedabad Branch 4",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Ahmedabad Branch 7",
+      "loans": 1,
+      "defaults": 1,
+      "default_pct": 100.0
+    },
+    {
+      "branch_name": "Ahmedabad Branch 7",
+      "loans": 1,
+      "defaults": 1,
+      "default_pct": 100.0
+    },
+    {
+      "branch_name": "Ahmedabad Branch 8",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Ahmedabad Branch 9",
+      "loans": 1,
+      "defaults": 1,
+      "default_pct": 100.0
+    },
+    {
+      "branch_name": "Bengaluru Branch 4",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Bengaluru Branch 5",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Bhopal Branch 2",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Bhopal Branch 2",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Bhopal Branch 5",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Bhopal Branch 6",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Bhopal Branch 7",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Bhopal Branch 7",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Bhopal Branch 7",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Bhopal Branch 8",
+      "loans": 1,
+      "defaults": 1,
+      "default_pct": 100.0
+    },
+    {
+      "branch_name": "Bhopal Branch 9",
+      "loans": 1,
+      "defaults": 1,
+      "default_pct": 100.0
+    },
+    {
+      "branch_name": "Chandigarh Branch 3",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Chandigarh Branch 5",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Chandigarh Branch 6",
+      "loans": 1,
+      "defaults": 1,
+      "default_pct": 100.0
+    },
+    {
+      "branch_name": "Chandigarh Branch 8",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Chandigarh Branch 8",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Chandigarh Branch 8",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Chennai Branch 3",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Chennai Branch 5",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Delhi Branch 3",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Delhi Branch 4",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Delhi Branch 5",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Delhi Branch 7",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Hyderabad Branch 4",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Hyderabad Branch 4",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Hyderabad Branch 5",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Indore Branch 1",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Jaipur Branch 2",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Jaipur Branch 3",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Jaipur Branch 5",
+      "loans": 1,
+      "defaults": 1,
+      "default_pct": 100.0
+    },
+    {
+      "branch_name": "Jaipur Branch 7",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Jaipur Branch 8",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Jaipur Branch 9",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kochi Branch 2",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kochi Branch 2",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kochi Branch 3",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kochi Branch 5",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kochi Branch 6",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kochi Branch 8",
+      "loans": 1,
+      "defaults": 1,
+      "default_pct": 100.0
+    },
+    {
+      "branch_name": "Kolkata Branch 1",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kolkata Branch 5",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Kolkata Branch 9",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Lucknow Branch 4",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Lucknow Branch 6",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Lucknow Branch 8",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Lucknow Branch 9",
+      "loans": 1,
+      "defaults": 1,
+      "default_pct": 100.0
+    },
+    {
+      "branch_name": "Mumbai Branch 9",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Nagpur Branch 5",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Nagpur Branch 6",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Nagpur Branch 7",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Pune Branch 2",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Pune Branch 6",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Pune Branch 6",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Pune Branch 9",
+      "loans": 1,
+      "defaults": 0,
+      "default_pct": 0.0
+    },
+    {
+      "branch_name": "Pune Branch 9",
+      "loans": 1,
+      "defaults": 1,
+      "default_pct": 100.0
+    }
+  ],
+  "profit_by_branch": [
+    {
+      "branch_name": "Lucknow Branch 3",
+      "revenue_cu": 30672.79,
+      "expense_cu": 456.5,
+      "profit_cu": 30216.29
+    },
+    {
+      "branch_name": "Delhi Branch 5",
+      "revenue_cu": 18266.44,
+      "expense_cu": 592.5,
+      "profit_cu": 17673.94
+    },
+    {
+      "branch_name": "Delhi Branch 9",
+      "revenue_cu": 16180.06,
+      "expense_cu": 491.0,
+      "profit_cu": 15689.06
+    },
+    {
+      "branch_name": "Kolkata Branch 2",
+      "revenue_cu": 15432.56,
+      "expense_cu": 244.5,
+      "profit_cu": 15188.06
+    },
+    {
+      "branch_name": "Kochi Branch 4",
+      "revenue_cu": 14413.56,
+      "expense_cu": 814.0,
+      "profit_cu": 13599.56
+    },
+    {
+      "branch_name": "Chennai Branch 1",
+      "revenue_cu": 14193.46,
+      "expense_cu": 615.0,
+      "profit_cu": 13578.46
+    },
+    {
+      "branch_name": "Kochi Branch 3",
+      "revenue_cu": 13521.62,
+      "expense_cu": 747.0,
+      "profit_cu": 12774.62
+    },
+    {
+      "branch_name": "Pune Branch 9",
+      "revenue_cu": 12462.75,
+      "expense_cu": 115.0,
+      "profit_cu": 12347.75
+    },
+    {
+      "branch_name": "Chennai Branch 3",
+      "revenue_cu": 12213.08,
+      "expense_cu": 435.5,
+      "profit_cu": 11777.58
+    },
+    {
+      "branch_name": "Nagpur Branch 6",
+      "revenue_cu": 12316.73,
+      "expense_cu": 579.0,
+      "profit_cu": 11737.73
+    },
+    {
+      "branch_name": "Pune Branch 1",
+      "revenue_cu": 12362.79,
+      "expense_cu": 656.0,
+      "profit_cu": 11706.79
+    },
+    {
+      "branch_name": "Mumbai Branch 2",
+      "revenue_cu": 11559.83,
+      "expense_cu": 341.5,
+      "profit_cu": 11218.33
+    },
+    {
+      "branch_name": "Chandigarh Branch 2",
+      "revenue_cu": 11838.41,
+      "expense_cu": 1423.79,
+      "profit_cu": 10414.62
+    },
+    {
+      "branch_name": "Kochi Branch 2",
+      "revenue_cu": 10609.51,
+      "expense_cu": 312.5,
+      "profit_cu": 10297.01
+    },
+    {
+      "branch_name": "Kochi Branch 2",
+      "revenue_cu": 10039.79,
+      "expense_cu": 129.0,
+      "profit_cu": 9910.79
+    },
+    {
+      "branch_name": "Mumbai Branch 9",
+      "revenue_cu": 9742.42,
+      "expense_cu": 262.5,
+      "profit_cu": 9479.92
+    },
+    {
+      "branch_name": "Bhopal Branch 6",
+      "revenue_cu": 9150.2,
+      "expense_cu": 585.5,
+      "profit_cu": 8564.7
+    },
+    {
+      "branch_name": "Pune Branch 6",
+      "revenue_cu": 8042.69,
+      "expense_cu": 119.0,
+      "profit_cu": 7923.69
+    },
+    {
+      "branch_name": "Chandigarh Branch 8",
+      "revenue_cu": 7884.51,
+      "expense_cu": 119.0,
+      "profit_cu": 7765.51
+    },
+    {
+      "branch_name": "Indore Branch 1",
+      "revenue_cu": 7861.61,
+      "expense_cu": 163.5,
+      "profit_cu": 7698.11
+    },
+    {
+      "branch_name": "Jaipur Branch 3",
+      "revenue_cu": 8255.79,
+      "expense_cu": 667.5,
+      "profit_cu": 7588.29
+    },
+    {
+      "branch_name": "Nagpur Branch 4",
+      "revenue_cu": 7486.86,
+      "expense_cu": 272.5,
+      "profit_cu": 7214.36
+    },
+    {
+      "branch_name": "Jaipur Branch 9",
+      "revenue_cu": 6633.64,
+      "expense_cu": 61.5,
+      "profit_cu": 6572.14
+    },
+    {
+      "branch_name": "Ahmedabad Branch 4",
+      "revenue_cu": 6535.1,
+      "expense_cu": 127.0,
+      "profit_cu": 6408.1
+    },
+    {
+      "branch_name": "Delhi Branch 4",
+      "revenue_cu": 6762.19,
+      "expense_cu": 427.0,
+      "profit_cu": 6335.19
+    },
+    {
+      "branch_name": "Pune Branch 7",
+      "revenue_cu": 6538.41,
+      "expense_cu": 590.0,
+      "profit_cu": 5948.41
+    },
+    {
+      "branch_name": "Delhi Branch 1",
+      "revenue_cu": 6534.4,
+      "expense_cu": 660.0,
+      "profit_cu": 5874.4
+    },
+    {
+      "branch_name": "Nagpur Branch 5",
+      "revenue_cu": 6026.16,
+      "expense_cu": 172.0,
+      "profit_cu": 5854.16
+    },
+    {
+      "branch_name": "Kochi Branch 8",
+      "revenue_cu": 5909.24,
+      "expense_cu": 121.0,
+      "profit_cu": 5788.24
+    },
+    {
+      "branch_name": "Hyderabad Branch 8",
+      "revenue_cu": 5867.94,
+      "expense_cu": 163.0,
+      "profit_cu": 5704.94
+    },
+    {
+      "branch_name": "Kochi Branch 1",
+      "revenue_cu": 5847.36,
+      "expense_cu": 254.0,
+      "profit_cu": 5593.36
+    },
+    {
+      "branch_name": "Bhopal Branch 9",
+      "revenue_cu": 6012.66,
+      "expense_cu": 505.0,
+      "profit_cu": 5507.66
+    },
+    {
+      "branch_name": "Kolkata Branch 6",
+      "revenue_cu": 5618.94,
+      "expense_cu": 187.5,
+      "profit_cu": 5431.44
+    },
+    {
+      "branch_name": "Bhopal Branch 5",
+      "revenue_cu": 6120.83,
+      "expense_cu": 707.5,
+      "profit_cu": 5413.33
+    },
+    {
+      "branch_name": "Chennai Branch 8",
+      "revenue_cu": 5658.32,
+      "expense_cu": 380.0,
+      "profit_cu": 5278.32
+    },
+    {
+      "branch_name": "Jaipur Branch 5",
+      "revenue_cu": 5502.12,
+      "expense_cu": 246.0,
+      "profit_cu": 5256.12
+    },
+    {
+      "branch_name": "Bhopal Branch 4",
+      "revenue_cu": 5779.29,
+      "expense_cu": 615.0,
+      "profit_cu": 5164.29
+    },
+    {
+      "branch_name": "Jaipur Branch 2",
+      "revenue_cu": 5233.92,
+      "expense_cu": 449.0,
+      "profit_cu": 4784.92
+    },
+    {
+      "branch_name": "Bhopal Branch 2",
+      "revenue_cu": 4884.51,
+      "expense_cu": 163.5,
+      "profit_cu": 4721.01
+    },
+    {
+      "branch_name": "Chandigarh Branch 4",
+      "revenue_cu": 5421.86,
+      "expense_cu": 730.0,
+      "profit_cu": 4691.86
+    },
+    {
+      "branch_name": "Kochi Branch 2",
+      "revenue_cu": 4892.7,
+      "expense_cu": 519.5,
+      "profit_cu": 4373.2
+    },
+    {
+      "branch_name": "Ahmedabad Branch 9",
+      "revenue_cu": 4324.42,
+      "expense_cu": 109.0,
+      "profit_cu": 4215.42
+    },
+    {
+      "branch_name": "Jaipur Branch 3",
+      "revenue_cu": 4289.49,
+      "expense_cu": 115.0,
+      "profit_cu": 4174.49
+    },
+    {
+      "branch_name": "Kochi Branch 5",
+      "revenue_cu": 4056.69,
+      "expense_cu": 58.5,
+      "profit_cu": 3998.19
+    },
+    {
+      "branch_name": "Bhopal Branch 7",
+      "revenue_cu": 3835.8,
+      "expense_cu": 111.0,
+      "profit_cu": 3724.8
+    },
+    {
+      "branch_name": "Delhi Branch 3",
+      "revenue_cu": 4109.29,
+      "expense_cu": 388.5,
+      "profit_cu": 3720.79
+    },
+    {
+      "branch_name": "Jaipur Branch 7",
+      "revenue_cu": 3971.17,
+      "expense_cu": 321.0,
+      "profit_cu": 3650.17
+    },
+    {
+      "branch_name": "Nagpur Branch 7",
+      "revenue_cu": 3742.47,
+      "expense_cu": 123.0,
+      "profit_cu": 3619.47
+    },
+    {
+      "branch_name": "Hyderabad Branch 5",
+      "revenue_cu": 4022.32,
+      "expense_cu": 590.0,
+      "profit_cu": 3432.32
+    },
+    {
+      "branch_name": "Hyderabad Branch 4",
+      "revenue_cu": 3562.77,
+      "expense_cu": 384.0,
+      "profit_cu": 3178.77
+    },
+    {
+      "branch_name": "Bhopal Branch 7",
+      "revenue_cu": 3074.97,
+      "expense_cu": 64.5,
+      "profit_cu": 3010.47
+    },
+    {
+      "branch_name": "Kolkata Branch 5",
+      "revenue_cu": 2999.67,
+      "expense_cu": 172.5,
+      "profit_cu": 2827.17
+    },
+    {
+      "branch_name": "Pune Branch 6",
+      "revenue_cu": 3292.84,
+      "expense_cu": 765.5,
+      "profit_cu": 2527.34
+    },
+    {
+      "branch_name": "Delhi Branch 5",
+      "revenue_cu": 2908.88,
+      "expense_cu": 446.0,
+      "profit_cu": 2462.88
+    },
+    {
+      "branch_name": "Bengaluru Branch 9",
+      "revenue_cu": 2499.95,
+      "expense_cu": 61.5,
+      "profit_cu": 2438.45
+    },
+    {
+      "branch_name": "Lucknow Branch 4",
+      "revenue_cu": 2774.22,
+      "expense_cu": 496.5,
+      "profit_cu": 2277.72
+    },
+    {
+      "branch_name": "Chandigarh Branch 8",
+      "revenue_cu": 2501.13,
+      "expense_cu": 242.0,
+      "profit_cu": 2259.13
+    },
+    {
+      "branch_name": "Chennai Branch 5",
+      "revenue_cu": 2899.65,
+      "expense_cu": 747.0,
+      "profit_cu": 2152.65
+    },
+    {
+      "branch_name": "Kolkata Branch 4",
+      "revenue_cu": 2294.66,
+      "expense_cu": 169.5,
+      "profit_cu": 2125.16
+    },
+    {
+      "branch_name": "Chandigarh Branch 5",
+      "revenue_cu": 2103.79,
+      "expense_cu": 57.5,
+      "profit_cu": 2046.29
+    },
+    {
+      "branch_name": "Ahmedabad Branch 7",
+      "revenue_cu": 2090.09,
+      "expense_cu": 57.5,
+      "profit_cu": 2032.59
+    },
+    {
+      "branch_name": "Kolkata Branch 2",
+      "revenue_cu": 2047.56,
+      "expense_cu": 105.0,
+      "profit_cu": 1942.56
+    },
+    {
+      "branch_name": "Lucknow Branch 6",
+      "revenue_cu": 2284.92,
+      "expense_cu": 358.5,
+      "profit_cu": 1926.42
+    },
+    {
+      "branch_name": "Hyderabad Branch 4",
+      "revenue_cu": 1891.21,
+      "expense_cu": 123.0,
+      "profit_cu": 1768.21
+    },
+    {
+      "branch_name": "Bhopal Branch 7",
+      "revenue_cu": 2841.61,
+      "expense_cu": 1116.23,
+      "profit_cu": 1725.38
+    },
+    {
+      "branch_name": "Kochi Branch 6",
+      "revenue_cu": 1758.83,
+      "expense_cu": 58.5,
+      "profit_cu": 1700.33
+    },
+    {
+      "branch_name": "Bengaluru Branch 4",
+      "revenue_cu": 2113.93,
+      "expense_cu": 477.5,
+      "profit_cu": 1636.43
+    },
+    {
+      "branch_name": "Lucknow Branch 9",
+      "revenue_cu": 1653.79,
+      "expense_cu": 115.5,
+      "profit_cu": 1538.29
+    },
+    {
+      "branch_name": "Chandigarh Branch 3",
+      "revenue_cu": 1814.35,
+      "expense_cu": 387.5,
+      "profit_cu": 1426.85
+    },
+    {
+      "branch_name": "Bengaluru Branch 5",
+      "revenue_cu": 1360.48,
+      "expense_cu": 58.5,
+      "profit_cu": 1301.98
+    },
+    {
+      "branch_name": "Ahmedabad Branch 8",
+      "revenue_cu": 1532.5,
+      "expense_cu": 400.5,
+      "profit_cu": 1132.0
+    },
+    {
+      "branch_name": "Bhopal Branch 2",
+      "revenue_cu": 1319.51,
+      "expense_cu": 381.0,
+      "profit_cu": 938.51
+    },
+    {
+      "branch_name": "Delhi Branch 7",
+      "revenue_cu": 1533.27,
+      "expense_cu": 647.5,
+      "profit_cu": 885.77
+    },
+    {
+      "branch_name": "Jaipur Branch 8",
+      "revenue_cu": 770.29,
+      "expense_cu": 67.0,
+      "profit_cu": 703.29
+    },
+    {
+      "branch_name": "Chennai Branch 3",
+      "revenue_cu": 979.35,
+      "expense_cu": 297.5,
+      "profit_cu": 681.85
+    },
+    {
+      "branch_name": "Pune Branch 9",
+      "revenue_cu": 1368.1,
+      "expense_cu": 744.5,
+      "profit_cu": 623.6
+    },
+    {
+      "branch_name": "Chandigarh Branch 6",
+      "revenue_cu": 953.73,
+      "expense_cu": 389.0,
+      "profit_cu": 564.73
+    },
+    {
+      "branch_name": "Lucknow Branch 4",
+      "revenue_cu": 570.45,
+      "expense_cu": 105.0,
+      "profit_cu": 465.45
+    },
+    {
+      "branch_name": "Lucknow Branch 8",
+      "revenue_cu": 500.66,
+      "expense_cu": 52.5,
+      "profit_cu": 448.16
+    },
+    {
+      "branch_name": "Kochi Branch 3",
+      "revenue_cu": 471.55,
+      "expense_cu": 54.5,
+      "profit_cu": 417.05
+    },
+    {
+      "branch_name": "Kolkata Branch 9",
+      "revenue_cu": 393.79,
+      "expense_cu": 107.0,
+      "profit_cu": 286.79
+    },
+    {
+      "branch_name": "Ahmedabad Branch 7",
+      "revenue_cu": 316.89,
+      "expense_cu": 59.5,
+      "profit_cu": 257.39
+    },
+    {
+      "branch_name": "Bhopal Branch 5",
+      "revenue_cu": 598.03,
+      "expense_cu": 438.0,
+      "profit_cu": 160.03
+    },
+    {
+      "branch_name": "Kolkata Branch 1",
+      "revenue_cu": 151.19,
+      "expense_cu": 60.5,
+      "profit_cu": 90.69
+    },
+    {
+      "branch_name": "Chandigarh Branch 8",
+      "revenue_cu": 300.1,
+      "expense_cu": 223.0,
+      "profit_cu": 77.1
+    },
+    {
+      "branch_name": "Bhopal Branch 8",
+      "revenue_cu": 597.31,
+      "expense_cu": 567.5,
+      "profit_cu": 29.81
+    },
+    {
+      "branch_name": "Bengaluru Branch 7",
+      "revenue_cu": 770.78,
+      "expense_cu": 749.5,
+      "profit_cu": 21.28
+    },
+    {
+      "branch_name": "Nagpur Branch 3",
+      "revenue_cu": 53.45,
+      "expense_cu": 64.0,
+      "profit_cu": -10.55
+    },
+    {
+      "branch_name": "Pune Branch 1",
+      "revenue_cu": 687.87,
+      "expense_cu": 742.5,
+      "profit_cu": -54.63
+    },
+    {
+      "branch_name": "Bhopal Branch 8",
+      "revenue_cu": 46.32,
+      "expense_cu": 117.0,
+      "profit_cu": -70.68
+    },
+    {
+      "branch_name": "Ahmedabad Branch 2",
+      "revenue_cu": 230.43,
+      "expense_cu": 320.0,
+      "profit_cu": -89.57
+    },
+    {
+      "branch_name": "Chandigarh Branch 6",
+      "revenue_cu": 460.21,
+      "expense_cu": 554.5,
+      "profit_cu": -94.29
+    },
+    {
+      "branch_name": "Kochi Branch 1",
+      "revenue_cu": 243.27,
+      "expense_cu": 353.5,
+      "profit_cu": -110.23
+    },
+    {
+      "branch_name": "Nagpur Branch 8",
+      "revenue_cu": 11.02,
+      "expense_cu": 123.0,
+      "profit_cu": -111.98
+    },
+    {
+      "branch_name": "Mumbai Branch 9",
+      "revenue_cu": 131.07,
+      "expense_cu": 252.5,
+      "profit_cu": -121.43
+    },
+    {
+      "branch_name": "Bengaluru Branch 6",
+      "revenue_cu": 139.01,
+      "expense_cu": 265.0,
+      "profit_cu": -125.99
+    },
+    {
+      "branch_name": "Kochi Branch 1",
+      "revenue_cu": 127.33,
+      "expense_cu": 272.5,
+      "profit_cu": -145.17
+    },
+    {
+      "branch_name": "Kolkata Branch 9",
+      "revenue_cu": 177.3,
+      "expense_cu": 333.5,
+      "profit_cu": -156.2
+    },
+    {
+      "branch_name": "Bengaluru Branch 7",
+      "revenue_cu": 80.52,
+      "expense_cu": 260.5,
+      "profit_cu": -179.98
+    },
+    {
+      "branch_name": "Kolkata Branch 5",
+      "revenue_cu": 532.65,
+      "expense_cu": 725.0,
+      "profit_cu": -192.35
+    },
+    {
+      "branch_name": "Mumbai Branch 5",
+      "revenue_cu": 168.32,
+      "expense_cu": 370.0,
+      "profit_cu": -201.68
+    },
+    {
+      "branch_name": "Mumbai Branch 6",
+      "revenue_cu": 117.34,
+      "expense_cu": 357.0,
+      "profit_cu": -239.66
+    },
+    {
+      "branch_name": "Ahmedabad Branch 7",
+      "revenue_cu": 267.27,
+      "expense_cu": 508.0,
+      "profit_cu": -240.73
+    },
+    {
+      "branch_name": "Chandigarh Branch 5",
+      "revenue_cu": 193.25,
+      "expense_cu": 436.0,
+      "profit_cu": -242.75
+    },
+    {
+      "branch_name": "Indore Branch 1",
+      "revenue_cu": 186.54,
+      "expense_cu": 431.5,
+      "profit_cu": -244.96
+    },
+    {
+      "branch_name": "Kolkata Branch 1",
+      "revenue_cu": 277.4,
+      "expense_cu": 523.5,
+      "profit_cu": -246.1
+    },
+    {
+      "branch_name": "Indore Branch 3",
+      "revenue_cu": 133.24,
+      "expense_cu": 392.0,
+      "profit_cu": -258.76
+    },
+    {
+      "branch_name": "Indore Branch 1",
+      "revenue_cu": 259.1,
+      "expense_cu": 521.0,
+      "profit_cu": -261.9
+    },
+    {
+      "branch_name": "Hyderabad Branch 8",
+      "revenue_cu": 247.77,
+      "expense_cu": 522.5,
+      "profit_cu": -274.73
+    },
+    {
+      "branch_name": "Bhopal Branch 8",
+      "revenue_cu": 302.8,
+      "expense_cu": 584.0,
+      "profit_cu": -281.2
+    },
+    {
+      "branch_name": "Mumbai Branch 3",
+      "revenue_cu": 117.47,
+      "expense_cu": 403.0,
+      "profit_cu": -285.53
+    },
+    {
+      "branch_name": "Pune Branch 3",
+      "revenue_cu": 192.92,
+      "expense_cu": 507.0,
+      "profit_cu": -314.08
+    },
+    {
+      "branch_name": "Kolkata Branch 2",
+      "revenue_cu": 271.8,
+      "expense_cu": 4666.13,
+      "profit_cu": -4394.33
+    },
+    {
+      "branch_name": "Bhopal Branch 5",
+      "revenue_cu": 299.06,
+      "expense_cu": 6079.31,
+      "profit_cu": -5780.25
+    }
+  ],
+  "monthly": [
+    {
+      "year": 2025,
+      "month": 1,
+      "transactions": 79,
+      "frauds": 0,
+      "volume_cu": 159562.78
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "transactions": 73,
+      "frauds": 2,
+      "volume_cu": 174209.27
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "transactions": 74,
+      "frauds": 1,
+      "volume_cu": 102187.95
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "transactions": 76,
+      "frauds": 0,
+      "volume_cu": 147121.48
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "transactions": 81,
+      "frauds": 0,
+      "volume_cu": 135438.02
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "transactions": 68,
+      "frauds": 0,
+      "volume_cu": 147126.8
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "transactions": 91,
+      "frauds": 0,
+      "volume_cu": 165726.62
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "transactions": 79,
+      "frauds": 0,
+      "volume_cu": 154787.34
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "transactions": 73,
+      "frauds": 0,
+      "volume_cu": 151326.27
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "transactions": 75,
+      "frauds": 0,
+      "volume_cu": 136916.35
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "transactions": 90,
+      "frauds": 1,
+      "volume_cu": 151283.88
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "transactions": 78,
+      "frauds": 0,
+      "volume_cu": 147632.53
+    }
+  ]
+}
